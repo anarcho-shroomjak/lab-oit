@@ -1,0 +1,242 @@
+.scrollDown {
+    color: #c6c6c6 !important;
+    text-decoration: none !important;
+}
+
+
+.section {
+    padding: 16px;
+    /* display: grid;
+    grid-template-columns: 1fr 1fr 1fr; */
+    display: flex;
+    justify-content: space-around;
+    justify-self: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+.section > .card {
+    min-width: 250px;
+    max-width: 250px;
+    color: #dedede;
+    border: 1px solid #1b1b1b;
+    border-radius: 12px;
+    background-color: #0b0b0b;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-item > .card {
+    color: #dedede;
+    border: 1px solid #1b1b1b;
+    border-radius: 12px;
+    background-color: #0b0b0b;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-width: 350px;
+}
+
+.img {
+    min-height: 200px;
+    flex-grow: 1;
+    background-position: center;
+    background-size: cover;
+    background-color: #fff;
+    /* background-repeat: no-repeat; */
+    overflow: hidden;
+    transition: transform 0.3s linear;
+    transform: scale(1);
+    z-index: 1;
+}
+
+.img:hover {
+    transform: scale(1.2);
+}
+
+.section > .card > div > img {
+    width: 100%;
+}
+
+.card > .text {
+    z-index: 3;
+    background-color: #0b0b0b;
+    display: flex;
+    /* padding: 10px; */
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.card > .text > div {
+    margin: 12px;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+.discount > :first-child {
+    display: inline-block;
+    position: relative;
+}
+
+.discount > :first-child::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotate(-15deg);
+    border-bottom: 2px solid #847f67;
+}
+
+.card .info {
+    margin-top: 4px;
+    display: flex;
+    color: #757575;
+    justify-content: space-between;
+    font-size: 0.8em;
+}
+
+.buy {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-top: 1px solid #333333;
+    margin-right: 8px;
+    margin-left: 8px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.buy > .price {
+    color: #757575;
+    font-size: 0.9em;
+}
+
+.btn {
+    text-align: center;
+    gap: 12px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    background-color: #847f67;
+    color: #0b0b0b;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    -webkit-transition: background-color 300ms linear;
+    -moz-transition: background-color 300ms linear;
+    -o-transition: background-color 300ms linear;
+    -ms-transition: background-color 300ms linear;
+    transition: background-color 300ms linear;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: #8a7d3e;
+}
+
+.btn > span {
+    font-size: 1.2em;
+}
+
+.block-header {
+    color: #dedede;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    text-align: center;
+    align-content: center;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    align-items: center;
+}
+
+.block-header > span:not(.material-icons) {
+    font-size: 22px;
+}
+
+.items {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.main-item {
+    padding: 16px;
+}
+
+.main-item .img {
+    min-height: 250px;
+}
+
+.section {
+    flex-grow: 1;
+    align-items: start;
+}
+
+.down {
+    margin-top: 8px; font-size: 28px !important;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.down:hover {
+    transform: translateY(8px);
+}
+
+.main-item {
+    justify-content: center;
+}
+
+@media screen and (max-width: 600px) {
+    .items {
+        flex-direction: column !important;
+    }
+
+    .main-item > .card {
+        width: 300px !important;
+        min-width: 300px !important;
+    }
+}
+
+.hidden {
+    opacity: 0;
+}
+
+#myBtn {
+  visibility: visible;
+  opacity: 0;
+  transition: visibility 0.3s, opacity 0.3s, transform 0.3s linear;
+  position: fixed;
+  bottom: 20px; 
+  right: 20px; /* Place the button 30px from the right */
+  z-index: 99; /* Make sure it does not overlap */
+  border: 2px solid transparent; 
+  outline: none; 
+  /* background-color: #0b0b0b; */
+  background-color: transparent;
+  color: #c6c6c6; /* Text color */
+  cursor: pointer; /* Add a mouse pointer on hover */
+  padding: 6px; /* Some padding */
+  border-radius: 4px; /* Rounded corners */
+  font-size: 24px !important; /* Increase font size */
+  line-height: 24px !important;
+  font-weight: 600;
+}
+
+#myBtn:hover {
+  /* border-color: #c6c6c6; Add a dark-grey background on hover */
+    transform: translateY(-4px);
+}
+
+/* #startBlock:target ~ #myBtn {
+  opacity: 1 !important;
+  pointer-events: auto;
+} */

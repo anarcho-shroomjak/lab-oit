@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/form.css">
+    <link rel="stylesheet" href="./styles/nav.css">
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet">
+
+      <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <title>Form - RADIOLOH.com</title>
+</head>
+<body>
+    <div class="my-nav">
+        <div class="bar">
+            <p class="header">RADIOLOH.COM</p>
+            <div class="links">
+                <p class="desk home-link">Хата</p>
+                <span class="material-icons mob home-link">home</span>
+                <p class="desk">Каталог</p>
+                <span class="material-icons mob">list</span>
+                <p class="active desk form-link">Звʼязок</p>
+                <span class="active material-icons mob form-link">phone</span>
+                <p class="desk">Про нас коханих</p>
+                <span class="material-icons">shopping_cart</span>
+            </div>
+        </div>
+        <div class="my-content">
+            <div class="my-text">
+                <div class="row">
+                <form class="col s12">
+                <div class="row" style="margin-bottom: 0;">
+                    <div class="input-field col s6">
+                        <input id="last_name" type="text">
+                        <label for="last_name">First Name</label>
+                    </div>
+                    <div class="input-field col s6">
+                        <input id="last_name" type="text">
+                        <label for="last_name">Last Name</label>
+                    </div>
+                </div>
+                <div class="row" style="margin-bottom: 0;">
+                    <div class="input-field col s12">
+                        <input id="email" type="email" class="validate">
+                        <label for="email">Email</label>
+                    </div>
+                </div>
+                <div class="row" style="margin-bottom: 0;">
+                        <div class="input-field col s12">
+                        <textarea rows="3" id="textarea1" class="materialize-textarea"></textarea>
+                        <label for="textarea1">Describe your order</label>
+                        </div>
+                </div>
+                <a class="waves-effect waves-light btn-small lime darken-3">
+                    <i class="material-icons left">send</i>
+                    send
+                </a>
+                </form>
+                </div>
+            </div>
+            <p class="my-copyright">© Photo by Athena Sandrini</p>
+        </div>
+
+    <script>
+        document.querySelectorAll('.home-link').forEach(el => {
+            el.addEventListener('click', () => {
+                location.href='./index.html'
+            })
+        })
+    </script>
+</body>
+</html>

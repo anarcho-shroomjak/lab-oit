@@ -1,0 +1,102 @@
+.my-nav {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../assets/nav-cover.jpg');
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid #1b1b1b;
+}
+
+.my-nav > .bar {
+    border-bottom: 1px solid #7E7E7E7F;
+    padding: 12px 12px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.links > p, .links > span {
+    color: #ededed7f;
+    font-size: 0.8em;
+    cursor: pointer;
+    -webkit-transition: color 300ms linear;
+    -moz-transition: color 300ms linear;
+    -o-transition: color 300ms linear;
+    -ms-transition: color 300ms linear;
+    transition: color 300ms linear;
+}
+
+.links > span {
+    font-size: 1.2em;
+}
+
+.links > p:hover, .links > span:hover {
+    color: #dedede;
+}
+
+.links > .active {
+    color: #dedede;
+}
+
+.bar > .header {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.my-content {
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.my-content > .my-text {
+    text-align: center;
+    color: #dedede;
+    font-weight: 300;
+}
+
+.my-content > .my-text > :first-child {
+    font-size: 2em;
+    font-weight: 400;
+}
+
+.my-content > .my-copyright {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    font-size: 0.7em;
+    color: #757575;
+}
+
+.mob {
+    display: none !important;
+    visibility: hidden;
+}
+
+@media screen and (max-width: 600px) {
+    .mob {
+        display: block !important;
+        visibility: visible;
+        transition: all .5s;
+    }
+    .desk {
+        display: none !important;
+        visibility: hidden;
+    }
+
+    .main-item {
+        display: flex;
+        justify-content: center;
+    }
+}
